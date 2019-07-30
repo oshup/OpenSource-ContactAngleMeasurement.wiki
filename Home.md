@@ -5,7 +5,7 @@ Welcome to the OpenSource-ContactAngleMeasurement wiki!
 ## Open Source Software that can calculate the contact angle from the photo taken
 
 ImageJ
-https://imagej.nih.gov/ij/
+* https://imagej.nih.gov/ij/
 
 http://bigwww.epfl.ch/demo/dropanalysis/
 * have a few drop analysis algorithms
