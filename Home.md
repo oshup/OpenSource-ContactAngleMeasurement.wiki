@@ -10,7 +10,7 @@ ImageJ
 
 EPFL droplet analysis software 
 * http://bigwww.epfl.ch/demo/dropanalysis/
-* provides a droplet analysis plugin
+* provides a droplet analysis plugin for ImageJ
 * have a few drop analysis algorithms
 * * DropSnake - B-spline snakes
 * * LBADSA - Young-Laplace equation
