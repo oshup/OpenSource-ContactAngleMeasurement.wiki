@@ -6,9 +6,11 @@ Welcome to the OpenSource-ContactAngleMeasurement wiki!
 
 ImageJ
 * https://imagej.nih.gov/ij/
+* needs a droplet analysis plugin
 
-EPFL droplet analysis software
+EPFL droplet analysis software 
 * http://bigwww.epfl.ch/demo/dropanalysis/
+* provides a droplet analysis plugin
 * have a few drop analysis algorithms
 * * DropSnake - B-spline snakes
 * * LBADSA - Young-Laplace equation
