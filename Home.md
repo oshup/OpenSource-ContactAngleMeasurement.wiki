@@ -28,10 +28,13 @@ Paper : Contact Angle Measurements Using a Simplified Experimental Setup
 * used an optical table with various machined metal fittings put together
 
 Paper : Contact angle measurement with a smartphone
-https://aip-scitation-org.uplib.idm.oclc.org/doi/10.1063/1.5022370
+* https://aip-scitation-org.uplib.idm.oclc.org/doi/10.1063/1.5022370
 
 Paper : Simple and Low-cost Contact Angle Measurements Using a Smartphone with a PDMS-Lens
-http://blogs.rsc.org/chipsandtips/2016/07/19/simple-and-low-cost-contact-angle-measurements-using-a-smartphone-with-a-pdms-lens/?doing_wp_cron=1566371190.6078109741210937500000
+* http://blogs.rsc.org/chipsandtips/2016/07/19/simple-and-low-cost-contact-angle-measurements-using-a-smartphone-with-a-pdms-lens/?doing_wp_cron=1566371190.6078109741210937500000
+
+Paper : Contact Angle Measurements Using Cellphone Cameras to Implement the Bikerman Method
+* https://www.shsu.edu/chm_dlw/Williams-Kuhn-et-al-2011-Galvanotechnik.pdf
 
 ## Useful Equipment
 
