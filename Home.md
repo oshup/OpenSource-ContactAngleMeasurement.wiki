@@ -27,6 +27,23 @@ Paper : Contact Angle Measurements Using a Simplified Experimental Setup
 * https://pubs.acs.org/doi/abs/10.1021/ed100468u
 * used an optical table with various machined metal fittings put together
 
+Paper : Contact angle measurement with a smartphone
+https://aip-scitation-org.uplib.idm.oclc.org/doi/10.1063/1.5022370
+
+Paper : Simple and Low-cost Contact Angle Measurements Using a Smartphone with a PDMS-Lens
+http://blogs.rsc.org/chipsandtips/2016/07/19/simple-and-low-cost-contact-angle-measurements-using-a-smartphone-with-a-pdms-lens/?doing_wp_cron=1566371190.6078109741210937500000
+
+## Useful Equipment
+
+Threaded Plunger Syringes
+* Syringes with a threaded plunger allowing for very precise droplet generation
+* https://www.hamiltoncompany.com/laboratory-products/syringes/syringe-applications/life-science-syringes/threaded-plunger-syringes#top
+
+Syringe Pump
+* A setup designed for very precise droplet generation with a normal syringe
+* https://www.chemyx.com/support/knowledge-base/getting-started/what-is-a-syringe-pump-3/ 
+
+
 ## Previous projects that can add value to this project
 OpenFlexure
 * https://gitlab.com/openflexure/openflexure-microscope/
