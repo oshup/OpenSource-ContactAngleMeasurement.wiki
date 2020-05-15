@@ -36,6 +36,9 @@ Paper : Simple and Low-cost Contact Angle Measurements Using a Smartphone with a
 Paper : Contact Angle Measurements Using Cellphone Cameras to Implement the Bikerman Method
 * https://www.shsu.edu/chm_dlw/Williams-Kuhn-et-al-2011-Galvanotechnik.pdf
 
+Paper: Surface tension measurement with a smartphone using a pendant drop
+https://doi.org/10.1016/j.colsurfa.2017.08.019
+
 ## Useful Equipment
 
 Threaded Plunger Syringes
